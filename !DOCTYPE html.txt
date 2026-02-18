@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            padding: 30px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+        }
+        h2 {
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Student Information</h1>
+
+<div class="card">
+    <h2>Karthik</h2>
+    <p>Roll No: 24091A3273</p>
+    <p>Branch: CSEDS</p>
+    <p>College: RGM Engineering College</p>
+</div>
+
+<div class="card">
+    <h2>Rahul</h2>
+    <p>Roll No: 24091A32C5</p>
+    <p>Branch: CSEDS</p>
+    <p>College: RGM Engineering College</p>
+</div>
+
+<div class="card">
+    <h2>Prasanna</h2>
+    <p>Roll No: 24091A3279</p>
+    <p>Branch: CSEDS</p>
+    <p>College: RGM Engineering College</p>
+</div>
+
+<div class="card">
+    <h2>Mohith</h2>
+    <p>Roll No: 24091A32A5</p>
+    <p>Branch: CSEDS</p>
+    <p>College: RGM Engineering College</p>
+</div>
+
+<div class="card">
+    <h2>Naveen</h2>
+    <p>Roll No: 24091A32B3</p>
+    <p>Branch: CSEDS</p>
+    <p>College: RGM Engineering College</p>
+</div>
+
+</body>
+</html>
